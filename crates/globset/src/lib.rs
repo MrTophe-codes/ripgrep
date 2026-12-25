@@ -157,6 +157,10 @@ macro_rules! debug {
     ($($token:tt)*) => {};
 }
 
+fn debut_de_correspondance(m: grep_matcher::Match) -> usize {
+    m.start()
+}
+
 /// Represents an error that can occur when parsing a glob pattern.
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub struct Error {

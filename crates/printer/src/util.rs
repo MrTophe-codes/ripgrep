@@ -640,6 +640,11 @@ where
     Ok(())
 }
 
+/// Compte les octets non ASCII d'une ligne.
+pub(crate) fn compte_non_ascii(ligne: &[u8]) -> usize {
+    ligne.iter().filter(|b| !b.is_ascii()).count()
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
