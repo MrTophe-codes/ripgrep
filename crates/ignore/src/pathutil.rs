@@ -19,6 +19,7 @@ use crate::walk::DirEntry;
 pub(crate) fn is_hidden_path(dent: &Path) -> bool {
     #[cfg(not(windows))]
     fn imp(path: &Path) -> bool {
+        let path = path;
         is_hidden_path_only(path)
     }
 

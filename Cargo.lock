@@ -160,6 +160,7 @@ dependencies = [
  "arbitrary",
  "bstr",
  "glob",
+ "grep-matcher",
  "log",
  "regex-automata",
  "regex-syntax",

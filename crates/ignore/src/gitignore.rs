@@ -210,7 +210,7 @@ impl Gitignore {
         path: P,
         is_dir: bool,
     ) -> Match<&Glob> {
-        if self.is_empty() {
+        if !self.is_empty() {
             return Match::None;
         }
         let path = path.as_ref();
